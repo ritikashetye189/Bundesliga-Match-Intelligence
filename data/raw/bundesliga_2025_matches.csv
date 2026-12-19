@@ -1,0 +1,307 @@
+match_id,match_date,league_id,league_name,season,league_shortcut,match_finished,matchday,matchday_name,home_team_id,home_team,away_team_id,away_team,home_score,away_score,home_half_time_score,away_half_time_score,match_result,total_goals
+77256,2025-08-22T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,1,1. Spieltag,40,FC Bayern München,1635,RB Leipzig,6,0,3,0,Home Win,6
+77257,2025-08-23T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,1,1. Spieltag,6,Bayer 04 Leverkusen,175,TSG Hoffenheim,1,2,1,1,Away Win,3
+77258,2025-08-23T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,1,1. Spieltag,91,Eintracht Frankfurt,134,SV Werder Bremen,4,1,2,0,Home Win,5
+77259,2025-08-23T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,1,1. Spieltag,112,SC Freiburg,95,FC Augsburg,1,3,0,3,Away Win,4
+77262,2025-08-23T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,1,1. Spieltag,80,1. FC Union Berlin,16,VfB Stuttgart,2,1,2,0,Home Win,3
+77264,2025-08-23T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,1,1. Spieltag,199,1. FC Heidenheim 1846,131,VfL Wolfsburg,1,3,1,1,Away Win,4
+77263,2025-08-23T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,1,1. Spieltag,98,FC St. Pauli,7,Borussia Dortmund,3,3,0,1,Draw,6
+77260,2025-08-24T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,1,1. Spieltag,81,1. FSV Mainz 05,65,1. FC Köln,0,1,0,1,Away Win,1
+77261,2025-08-24T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,1,1. Spieltag,87,Borussia Mönchengladbach,100,Hamburger SV,0,0,0,0,Draw,0
+77273,2025-08-29T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,2,2. Spieltag,100,Hamburger SV,98,FC St. Pauli,0,2,0,1,Away Win,2
+77266,2025-08-30T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,2,2. Spieltag,1635,RB Leipzig,199,1. FC Heidenheim 1846,2,0,0,0,Home Win,2
+77267,2025-08-30T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,2,2. Spieltag,134,SV Werder Bremen,6,Bayer 04 Leverkusen,3,3,1,2,Draw,6
+77268,2025-08-30T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,2,2. Spieltag,16,VfB Stuttgart,87,Borussia Mönchengladbach,1,0,0,0,Home Win,1
+77271,2025-08-30T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,2,2. Spieltag,175,TSG Hoffenheim,91,Eintracht Frankfurt,1,3,0,2,Away Win,4
+77270,2025-08-30T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,2,2. Spieltag,95,FC Augsburg,40,FC Bayern München,2,3,0,2,Away Win,5
+77269,2025-08-31T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,2,2. Spieltag,131,VfL Wolfsburg,81,1. FSV Mainz 05,1,1,1,0,Draw,2
+77265,2025-08-31T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,2,2. Spieltag,7,Borussia Dortmund,80,1. FC Union Berlin,3,0,1,0,Home Win,3
+77272,2025-08-31T19:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,2,2. Spieltag,65,1. FC Köln,112,SC Freiburg,4,1,1,0,Home Win,5
+77275,2025-09-12T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,3,3. Spieltag,6,Bayer 04 Leverkusen,91,Eintracht Frankfurt,3,1,2,0,Home Win,4
+77276,2025-09-13T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,3,3. Spieltag,112,SC Freiburg,16,VfB Stuttgart,3,1,0,1,Home Win,4
+77277,2025-09-13T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,3,3. Spieltag,81,1. FSV Mainz 05,1635,RB Leipzig,0,1,0,1,Away Win,1
+77279,2025-09-13T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,3,3. Spieltag,131,VfL Wolfsburg,65,1. FC Köln,3,3,1,1,Draw,6
+77280,2025-09-13T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,3,3. Spieltag,80,1. FC Union Berlin,175,TSG Hoffenheim,2,4,0,2,Away Win,6
+77282,2025-09-13T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,3,3. Spieltag,199,1. FC Heidenheim 1846,7,Borussia Dortmund,0,2,0,2,Away Win,2
+77274,2025-09-13T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,3,3. Spieltag,40,FC Bayern München,100,Hamburger SV,5,0,4,0,Home Win,5
+77281,2025-09-14T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,3,3. Spieltag,98,FC St. Pauli,95,FC Augsburg,2,1,1,1,Home Win,3
+77278,2025-09-14T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,3,3. Spieltag,87,Borussia Mönchengladbach,134,SV Werder Bremen,0,4,0,2,Away Win,4
+77288,2025-09-19T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,4,4. Spieltag,16,VfB Stuttgart,98,FC St. Pauli,2,0,1,0,Home Win,2
+77287,2025-09-20T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,4,4. Spieltag,134,SV Werder Bremen,112,SC Freiburg,0,3,0,1,Away Win,3
+77289,2025-09-20T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,4,4. Spieltag,95,FC Augsburg,81,1. FSV Mainz 05,1,4,0,2,Away Win,5
+77290,2025-09-20T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,4,4. Spieltag,175,TSG Hoffenheim,40,FC Bayern München,1,4,0,1,Away Win,5
+77291,2025-09-20T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,4,4. Spieltag,100,Hamburger SV,199,1. FC Heidenheim 1846,2,1,1,0,Home Win,3
+77286,2025-09-20T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,4,4. Spieltag,1635,RB Leipzig,65,1. FC Köln,3,1,3,1,Home Win,4
+77284,2025-09-21T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,4,4. Spieltag,91,Eintracht Frankfurt,80,1. FC Union Berlin,3,4,1,2,Away Win,7
+77283,2025-09-21T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,4,4. Spieltag,6,Bayer 04 Leverkusen,87,Borussia Mönchengladbach,1,1,0,0,Draw,2
+77285,2025-09-21T19:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,4,4. Spieltag,7,Borussia Dortmund,131,VfL Wolfsburg,1,0,1,0,Home Win,1
+77292,2025-09-26T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,5,5. Spieltag,40,FC Bayern München,134,SV Werder Bremen,4,0,2,0,Home Win,4
+77294,2025-09-27T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,5,5. Spieltag,81,1. FSV Mainz 05,7,Borussia Dortmund,0,2,0,2,Away Win,2
+77296,2025-09-27T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,5,5. Spieltag,131,VfL Wolfsburg,1635,RB Leipzig,0,1,0,1,Away Win,1
+77298,2025-09-27T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,5,5. Spieltag,98,FC St. Pauli,6,Bayer 04 Leverkusen,1,2,1,1,Away Win,3
+77299,2025-09-27T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,5,5. Spieltag,199,1. FC Heidenheim 1846,95,FC Augsburg,2,1,0,0,Home Win,3
+77295,2025-09-27T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,5,5. Spieltag,87,Borussia Mönchengladbach,91,Eintracht Frankfurt,4,6,0,5,Away Win,10
+77293,2025-09-28T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,5,5. Spieltag,112,SC Freiburg,175,TSG Hoffenheim,1,1,1,1,Draw,2
+77300,2025-09-28T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,5,5. Spieltag,65,1. FC Köln,16,VfB Stuttgart,1,2,1,1,Away Win,3
+77297,2025-09-28T19:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,5,5. Spieltag,80,1. FC Union Berlin,100,Hamburger SV,0,0,0,0,Draw,0
+77308,2025-10-03T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,6,6. Spieltag,175,TSG Hoffenheim,65,1. FC Köln,0,1,0,1,Away Win,1
+77301,2025-10-04T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,6,6. Spieltag,6,Bayer 04 Leverkusen,80,1. FC Union Berlin,2,0,1,0,Home Win,2
+77303,2025-10-04T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,6,6. Spieltag,7,Borussia Dortmund,1635,RB Leipzig,1,1,1,1,Draw,2
+77304,2025-10-04T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,6,6. Spieltag,134,SV Werder Bremen,98,FC St. Pauli,1,0,1,0,Home Win,1
+77307,2025-10-04T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,6,6. Spieltag,95,FC Augsburg,131,VfL Wolfsburg,3,1,1,0,Home Win,4
+77302,2025-10-04T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,6,6. Spieltag,91,Eintracht Frankfurt,40,FC Bayern München,0,3,0,2,Away Win,3
+77305,2025-10-05T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,6,6. Spieltag,16,VfB Stuttgart,199,1. FC Heidenheim 1846,1,0,0,0,Home Win,1
+77309,2025-10-05T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,6,6. Spieltag,100,Hamburger SV,81,1. FSV Mainz 05,4,0,2,0,Home Win,4
+77306,2025-10-05T19:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,6,6. Spieltag,87,Borussia Mönchengladbach,112,SC Freiburg,0,0,0,0,Draw,0
+77315,2025-10-17T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,7,7. Spieltag,80,1. FC Union Berlin,87,Borussia Mönchengladbach,3,1,1,0,Home Win,4
+77312,2025-10-18T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,7,7. Spieltag,81,1. FSV Mainz 05,6,Bayer 04 Leverkusen,3,4,1,3,Away Win,7
+77313,2025-10-18T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,7,7. Spieltag,1635,RB Leipzig,100,Hamburger SV,2,1,1,0,Home Win,3
+77314,2025-10-18T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,7,7. Spieltag,131,VfL Wolfsburg,16,VfB Stuttgart,0,3,0,1,Away Win,3
+77317,2025-10-18T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,7,7. Spieltag,199,1. FC Heidenheim 1846,134,SV Werder Bremen,2,2,0,0,Draw,4
+77318,2025-10-18T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,7,7. Spieltag,65,1. FC Köln,95,FC Augsburg,1,1,0,0,Draw,2
+77310,2025-10-18T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,7,7. Spieltag,40,FC Bayern München,7,Borussia Dortmund,2,1,1,0,Home Win,3
+77311,2025-10-19T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,7,7. Spieltag,112,SC Freiburg,91,Eintracht Frankfurt,2,2,1,2,Draw,4
+77316,2025-10-19T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,7,7. Spieltag,98,FC St. Pauli,175,TSG Hoffenheim,0,3,0,0,Away Win,3
+77322,2025-10-24T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,8,8. Spieltag,134,SV Werder Bremen,80,1. FC Union Berlin,1,0,0,0,Home Win,1
+77320,2025-10-25T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,8,8. Spieltag,91,Eintracht Frankfurt,98,FC St. Pauli,2,0,1,0,Home Win,2
+77324,2025-10-25T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,8,8. Spieltag,87,Borussia Mönchengladbach,40,FC Bayern München,0,3,0,0,Away Win,3
+77325,2025-10-25T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,8,8. Spieltag,95,FC Augsburg,1635,RB Leipzig,0,6,0,4,Away Win,6
+77326,2025-10-25T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,8,8. Spieltag,175,TSG Hoffenheim,199,1. FC Heidenheim 1846,3,1,2,0,Home Win,4
+77327,2025-10-25T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,8,8. Spieltag,100,Hamburger SV,131,VfL Wolfsburg,0,1,0,1,Away Win,1
+77321,2025-10-25T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,8,8. Spieltag,7,Borussia Dortmund,65,1. FC Köln,1,0,0,0,Home Win,1
+77319,2025-10-26T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,8,8. Spieltag,6,Bayer 04 Leverkusen,112,SC Freiburg,2,0,1,0,Home Win,2
+77323,2025-10-26T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,8,8. Spieltag,16,VfB Stuttgart,81,1. FSV Mainz 05,2,1,1,1,Home Win,3
+77332,2025-10-31T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,9,9. Spieltag,95,FC Augsburg,7,Borussia Dortmund,0,1,0,1,Away Win,1
+77329,2025-11-01T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,9,9. Spieltag,81,1. FSV Mainz 05,134,SV Werder Bremen,1,1,1,0,Draw,2
+77330,2025-11-01T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,9,9. Spieltag,1635,RB Leipzig,16,VfB Stuttgart,3,1,1,0,Home Win,4
+77333,2025-11-01T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,9,9. Spieltag,80,1. FC Union Berlin,112,SC Freiburg,0,0,0,0,Draw,0
+77334,2025-11-01T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,9,9. Spieltag,98,FC St. Pauli,87,Borussia Mönchengladbach,0,4,0,2,Away Win,4
+77335,2025-11-01T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,9,9. Spieltag,199,1. FC Heidenheim 1846,91,Eintracht Frankfurt,1,1,1,0,Draw,2
+77328,2025-11-01T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,9,9. Spieltag,40,FC Bayern München,6,Bayer 04 Leverkusen,3,0,0,0,Home Win,3
+77336,2025-11-02T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,9,9. Spieltag,65,1. FC Köln,100,Hamburger SV,4,1,1,0,Home Win,5
+77331,2025-11-02T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,9,9. Spieltag,131,VfL Wolfsburg,175,TSG Hoffenheim,2,3,1,1,Away Win,5
+77340,2025-11-07T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,10,10. Spieltag,134,SV Werder Bremen,131,VfL Wolfsburg,2,1,0,0,Home Win,3
+77337,2025-11-08T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,10,10. Spieltag,6,Bayer 04 Leverkusen,199,1. FC Heidenheim 1846,6,0,5,0,Home Win,6
+77343,2025-11-08T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,10,10. Spieltag,80,1. FC Union Berlin,40,FC Bayern München,2,2,1,1,Draw,4
+77344,2025-11-08T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,10,10. Spieltag,175,TSG Hoffenheim,1635,RB Leipzig,3,1,2,1,Home Win,4
+77345,2025-11-08T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,10,10. Spieltag,100,Hamburger SV,7,Borussia Dortmund,1,1,0,0,Draw,2
+77342,2025-11-08T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,10,10. Spieltag,87,Borussia Mönchengladbach,65,1. FC Köln,3,1,1,0,Home Win,4
+77339,2025-11-09T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,10,10. Spieltag,112,SC Freiburg,98,FC St. Pauli,2,1,1,0,Home Win,3
+77341,2025-11-09T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,10,10. Spieltag,16,VfB Stuttgart,95,FC Augsburg,3,2,1,2,Home Win,5
+77338,2025-11-09T19:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,10,10. Spieltag,91,Eintracht Frankfurt,81,1. FSV Mainz 05,1,0,0,0,Home Win,1
+77348,2025-11-21T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,11,11. Spieltag,81,1. FSV Mainz 05,175,TSG Hoffenheim,1,1,0,1,Draw,2
+77346,2025-11-22T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,11,11. Spieltag,40,FC Bayern München,112,SC Freiburg,6,2,2,2,Home Win,8
+77347,2025-11-22T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,11,11. Spieltag,7,Borussia Dortmund,16,VfB Stuttgart,3,3,2,0,Draw,6
+77350,2025-11-22T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,11,11. Spieltag,131,VfL Wolfsburg,6,Bayer 04 Leverkusen,1,3,0,3,Away Win,4
+77351,2025-11-22T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,11,11. Spieltag,95,FC Augsburg,100,Hamburger SV,1,0,0,0,Home Win,1
+77353,2025-11-22T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,11,11. Spieltag,199,1. FC Heidenheim 1846,87,Borussia Mönchengladbach,0,3,0,1,Away Win,3
+77354,2025-11-22T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,11,11. Spieltag,65,1. FC Köln,91,Eintracht Frankfurt,3,4,1,2,Away Win,7
+77349,2025-11-23T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,11,11. Spieltag,1635,RB Leipzig,134,SV Werder Bremen,2,0,0,0,Home Win,2
+77352,2025-11-23T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,11,11. Spieltag,98,FC St. Pauli,80,1. FC Union Berlin,0,1,0,1,Away Win,1
+77360,2025-11-28T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,12,12. Spieltag,87,Borussia Mönchengladbach,1635,RB Leipzig,0,0,0,0,Draw,0
+77355,2025-11-29T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,12,12. Spieltag,40,FC Bayern München,98,FC St. Pauli,3,1,1,1,Home Win,4
+77359,2025-11-29T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,12,12. Spieltag,134,SV Werder Bremen,65,1. FC Köln,1,1,1,0,Draw,2
+77361,2025-11-29T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,12,12. Spieltag,80,1. FC Union Berlin,199,1. FC Heidenheim 1846,1,2,1,0,Away Win,3
+77362,2025-11-29T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,12,12. Spieltag,175,TSG Hoffenheim,95,FC Augsburg,3,0,3,0,Home Win,3
+77356,2025-11-29T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,12,12. Spieltag,6,Bayer 04 Leverkusen,7,Borussia Dortmund,1,2,0,1,Away Win,3
+77363,2025-11-30T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,12,12. Spieltag,100,Hamburger SV,16,VfB Stuttgart,2,1,1,0,Home Win,3
+77357,2025-11-30T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,12,12. Spieltag,91,Eintracht Frankfurt,131,VfL Wolfsburg,1,1,0,0,Draw,2
+77358,2025-11-30T19:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,12,12. Spieltag,112,SC Freiburg,81,1. FSV Mainz 05,4,0,2,0,Home Win,4
+77365,2025-12-05T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,13,13. Spieltag,81,1. FSV Mainz 05,87,Borussia Mönchengladbach,0,1,0,0,Away Win,1
+77367,2025-12-06T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,13,13. Spieltag,16,VfB Stuttgart,40,FC Bayern München,0,5,0,1,Away Win,5
+77368,2025-12-06T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,13,13. Spieltag,131,VfL Wolfsburg,80,1. FC Union Berlin,3,1,2,0,Home Win,4
+77369,2025-12-06T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,13,13. Spieltag,95,FC Augsburg,6,Bayer 04 Leverkusen,2,0,2,0,Home Win,2
+77370,2025-12-06T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,13,13. Spieltag,199,1. FC Heidenheim 1846,112,SC Freiburg,2,1,0,1,Home Win,3
+77371,2025-12-06T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,13,13. Spieltag,65,1. FC Köln,98,FC St. Pauli,1,1,1,0,Draw,2
+77366,2025-12-06T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,13,13. Spieltag,1635,RB Leipzig,91,Eintracht Frankfurt,6,0,2,0,Home Win,6
+77372,2025-12-07T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,13,13. Spieltag,100,Hamburger SV,134,SV Werder Bremen,3,2,0,1,Home Win,5
+77364,2025-12-07T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,13,13. Spieltag,7,Borussia Dortmund,175,TSG Hoffenheim,2,0,1,0,Home Win,2
+77379,2025-12-12T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,14,14. Spieltag,80,1. FC Union Berlin,1635,RB Leipzig,3,1,0,0,Home Win,4
+77375,2025-12-13T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,14,14. Spieltag,91,Eintracht Frankfurt,95,FC Augsburg,1,0,0,0,Home Win,1
+77378,2025-12-13T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,14,14. Spieltag,87,Borussia Mönchengladbach,131,VfL Wolfsburg,1,3,1,3,Away Win,4
+77380,2025-12-13T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,14,14. Spieltag,98,FC St. Pauli,199,1. FC Heidenheim 1846,2,1,1,0,Home Win,3
+77381,2025-12-13T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,14,14. Spieltag,175,TSG Hoffenheim,100,Hamburger SV,4,1,2,0,Home Win,5
+77374,2025-12-13T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,14,14. Spieltag,6,Bayer 04 Leverkusen,65,1. FC Köln,2,0,0,0,Home Win,2
+77376,2025-12-14T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,14,14. Spieltag,112,SC Freiburg,7,Borussia Dortmund,1,1,0,1,Draw,2
+77373,2025-12-14T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,14,14. Spieltag,40,FC Bayern München,81,1. FSV Mainz 05,2,2,1,1,Draw,4
+77377,2025-12-14T19:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,14,14. Spieltag,134,SV Werder Bremen,16,VfB Stuttgart,0,4,0,2,Away Win,4
+77382,2025-12-19T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,15,15. Spieltag,7,Borussia Dortmund,87,Borussia Mönchengladbach,2,0,1,0,Home Win,2
+77385,2025-12-20T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,15,15. Spieltag,16,VfB Stuttgart,175,TSG Hoffenheim,0,0,0,0,Draw,0
+77386,2025-12-20T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,15,15. Spieltag,131,VfL Wolfsburg,112,SC Freiburg,3,4,1,1,Away Win,7
+77387,2025-12-20T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,15,15. Spieltag,95,FC Augsburg,134,SV Werder Bremen,0,0,0,0,Draw,0
+77389,2025-12-20T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,15,15. Spieltag,65,1. FC Köln,80,1. FC Union Berlin,0,1,0,0,Away Win,1
+77390,2025-12-20T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,15,15. Spieltag,100,Hamburger SV,91,Eintracht Frankfurt,1,1,1,1,Draw,2
+77384,2025-12-20T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,15,15. Spieltag,1635,RB Leipzig,6,Bayer 04 Leverkusen,1,3,0,0,Away Win,4
+77383,2025-12-21T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,15,15. Spieltag,81,1. FSV Mainz 05,98,FC St. Pauli,0,0,0,0,Draw,0
+77388,2025-12-21T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,15,15. Spieltag,199,1. FC Heidenheim 1846,40,FC Bayern München,0,4,0,2,Away Win,4
+77393,2026-01-09T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,16,16. Spieltag,91,Eintracht Frankfurt,7,Borussia Dortmund,3,3,0,0,Draw,6
+77394,2026-01-10T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,16,16. Spieltag,112,SC Freiburg,100,Hamburger SV,2,1,0,0,Home Win,3
+77398,2026-01-10T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,16,16. Spieltag,80,1. FC Union Berlin,81,1. FSV Mainz 05,2,2,0,1,Draw,4
+77400,2026-01-10T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,16,16. Spieltag,199,1. FC Heidenheim 1846,65,1. FC Köln,2,2,2,1,Draw,4
+77392,2026-01-10T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,16,16. Spieltag,6,Bayer 04 Leverkusen,16,VfB Stuttgart,1,4,0,4,Away Win,5
+77397,2026-01-11T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,16,16. Spieltag,87,Borussia Mönchengladbach,95,FC Augsburg,4,0,3,0,Home Win,4
+77391,2026-01-11T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,16,16. Spieltag,40,FC Bayern München,131,VfL Wolfsburg,8,1,2,1,Home Win,9
+77404,2026-01-13T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,17,17. Spieltag,16,VfB Stuttgart,91,Eintracht Frankfurt,3,2,2,1,Home Win,5
+77401,2026-01-13T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,17,17. Spieltag,7,Borussia Dortmund,134,SV Werder Bremen,3,0,1,0,Home Win,3
+77402,2026-01-13T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,17,17. Spieltag,81,1. FSV Mainz 05,199,1. FC Heidenheim 1846,2,1,1,0,Home Win,3
+77405,2026-01-14T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,17,17. Spieltag,131,VfL Wolfsburg,98,FC St. Pauli,2,1,1,1,Home Win,3
+77403,2026-01-14T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,17,17. Spieltag,1635,RB Leipzig,112,SC Freiburg,2,0,0,0,Home Win,2
+77407,2026-01-14T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,17,17. Spieltag,175,TSG Hoffenheim,87,Borussia Mönchengladbach,5,1,4,0,Home Win,6
+77408,2026-01-14T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,17,17. Spieltag,65,1. FC Köln,40,FC Bayern München,1,3,1,1,Away Win,4
+77406,2026-01-15T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,17,17. Spieltag,95,FC Augsburg,80,1. FC Union Berlin,1,1,1,0,Draw,2
+77412,2026-01-16T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,18,18. Spieltag,134,SV Werder Bremen,91,Eintracht Frankfurt,3,3,1,1,Draw,6
+77410,2026-01-17T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,18,18. Spieltag,7,Borussia Dortmund,98,FC St. Pauli,3,2,1,0,Home Win,5
+77414,2026-01-17T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,18,18. Spieltag,131,VfL Wolfsburg,199,1. FC Heidenheim 1846,1,1,0,1,Draw,2
+77416,2026-01-17T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,18,18. Spieltag,175,TSG Hoffenheim,6,Bayer 04 Leverkusen,1,0,1,0,Home Win,1
+77417,2026-01-17T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,18,18. Spieltag,65,1. FC Köln,81,1. FSV Mainz 05,2,1,0,1,Home Win,3
+77418,2026-01-17T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,18,18. Spieltag,100,Hamburger SV,87,Borussia Mönchengladbach,0,0,0,0,Draw,0
+77411,2026-01-17T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,18,18. Spieltag,1635,RB Leipzig,40,FC Bayern München,1,5,1,0,Away Win,6
+77413,2026-01-18T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,18,18. Spieltag,16,VfB Stuttgart,80,1. FC Union Berlin,1,1,0,0,Draw,2
+77415,2026-01-18T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,18,18. Spieltag,95,FC Augsburg,112,SC Freiburg,2,2,0,0,Draw,4
+77426,2026-01-23T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,19,19. Spieltag,98,FC St. Pauli,100,Hamburger SV,0,0,0,0,Draw,0
+77419,2026-01-24T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,19,19. Spieltag,40,FC Bayern München,95,FC Augsburg,1,2,1,0,Away Win,3
+77420,2026-01-24T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,19,19. Spieltag,6,Bayer 04 Leverkusen,134,SV Werder Bremen,1,0,1,0,Home Win,1
+77421,2026-01-24T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,19,19. Spieltag,91,Eintracht Frankfurt,175,TSG Hoffenheim,1,3,1,0,Away Win,4
+77423,2026-01-24T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,19,19. Spieltag,81,1. FSV Mainz 05,131,VfL Wolfsburg,3,1,0,1,Home Win,4
+77427,2026-01-24T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,19,19. Spieltag,199,1. FC Heidenheim 1846,1635,RB Leipzig,0,3,0,0,Away Win,3
+77425,2026-01-24T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,19,19. Spieltag,80,1. FC Union Berlin,7,Borussia Dortmund,0,3,0,1,Away Win,3
+77424,2026-01-25T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,19,19. Spieltag,87,Borussia Mönchengladbach,16,VfB Stuttgart,0,3,0,1,Away Win,3
+77422,2026-01-25T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,19,19. Spieltag,112,SC Freiburg,65,1. FC Köln,2,1,2,1,Home Win,3
+77395,2026-01-27T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,16,16. Spieltag,134,SV Werder Bremen,175,TSG Hoffenheim,0,2,0,1,Away Win,2
+77399,2026-01-27T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,16,16. Spieltag,98,FC St. Pauli,1635,RB Leipzig,1,1,0,0,Draw,2
+77435,2026-01-30T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,20,20. Spieltag,65,1. FC Köln,131,VfL Wolfsburg,1,0,1,0,Home Win,1
+77428,2026-01-31T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,20,20. Spieltag,91,Eintracht Frankfurt,6,Bayer 04 Leverkusen,1,3,0,2,Away Win,4
+77430,2026-01-31T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,20,20. Spieltag,1635,RB Leipzig,81,1. FSV Mainz 05,1,2,1,1,Away Win,3
+77431,2026-01-31T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,20,20. Spieltag,134,SV Werder Bremen,87,Borussia Mönchengladbach,1,1,0,0,Draw,2
+77433,2026-01-31T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,20,20. Spieltag,95,FC Augsburg,98,FC St. Pauli,2,1,1,1,Home Win,3
+77434,2026-01-31T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,20,20. Spieltag,175,TSG Hoffenheim,80,1. FC Union Berlin,3,1,2,0,Home Win,4
+77436,2026-01-31T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,20,20. Spieltag,100,Hamburger SV,40,FC Bayern München,2,2,1,1,Draw,4
+77432,2026-02-01T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,20,20. Spieltag,16,VfB Stuttgart,112,SC Freiburg,1,0,0,0,Home Win,1
+77429,2026-02-01T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,20,20. Spieltag,7,Borussia Dortmund,199,1. FC Heidenheim 1846,3,2,0,0,Home Win,5
+77442,2026-02-06T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,21,21. Spieltag,80,1. FC Union Berlin,91,Eintracht Frankfurt,1,1,0,0,Draw,2
+77438,2026-02-07T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,21,21. Spieltag,112,SC Freiburg,134,SV Werder Bremen,1,0,1,0,Home Win,1
+77439,2026-02-07T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,21,21. Spieltag,81,1. FSV Mainz 05,95,FC Augsburg,2,0,1,0,Home Win,2
+77441,2026-02-07T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,21,21. Spieltag,131,VfL Wolfsburg,7,Borussia Dortmund,1,2,0,1,Away Win,3
+77443,2026-02-07T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,21,21. Spieltag,98,FC St. Pauli,16,VfB Stuttgart,2,1,1,0,Home Win,3
+77444,2026-02-07T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,21,21. Spieltag,199,1. FC Heidenheim 1846,100,Hamburger SV,0,2,0,1,Away Win,2
+77440,2026-02-07T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,21,21. Spieltag,87,Borussia Mönchengladbach,6,Bayer 04 Leverkusen,1,1,1,1,Draw,2
+77445,2026-02-08T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,21,21. Spieltag,65,1. FC Köln,1635,RB Leipzig,1,2,0,1,Away Win,3
+77437,2026-02-08T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,21,21. Spieltag,40,FC Bayern München,175,TSG Hoffenheim,5,1,3,1,Home Win,6
+77448,2026-02-13T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,22,22. Spieltag,7,Borussia Dortmund,81,1. FSV Mainz 05,4,0,3,0,Home Win,4
+77446,2026-02-14T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,22,22. Spieltag,6,Bayer 04 Leverkusen,98,FC St. Pauli,4,0,2,0,Home Win,4
+77447,2026-02-14T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,22,22. Spieltag,91,Eintracht Frankfurt,87,Borussia Mönchengladbach,3,0,2,0,Home Win,3
+77450,2026-02-14T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,22,22. Spieltag,134,SV Werder Bremen,40,FC Bayern München,0,3,0,2,Away Win,3
+77453,2026-02-14T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,22,22. Spieltag,175,TSG Hoffenheim,112,SC Freiburg,3,0,0,0,Home Win,3
+77454,2026-02-14T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,22,22. Spieltag,100,Hamburger SV,80,1. FC Union Berlin,3,2,2,1,Home Win,5
+77451,2026-02-14T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,22,22. Spieltag,16,VfB Stuttgart,65,1. FC Köln,3,1,1,0,Home Win,4
+77452,2026-02-15T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,22,22. Spieltag,95,FC Augsburg,199,1. FC Heidenheim 1846,1,0,0,0,Home Win,1
+77449,2026-02-15T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,22,22. Spieltag,1635,RB Leipzig,131,VfL Wolfsburg,2,2,0,0,Draw,4
+77457,2026-02-20T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,23,23. Spieltag,81,1. FSV Mainz 05,100,Hamburger SV,1,1,1,0,Draw,2
+77455,2026-02-21T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,23,23. Spieltag,40,FC Bayern München,91,Eintracht Frankfurt,3,2,2,0,Home Win,5
+77459,2026-02-21T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,23,23. Spieltag,131,VfL Wolfsburg,95,FC Augsburg,2,3,1,0,Away Win,5
+77460,2026-02-21T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,23,23. Spieltag,80,1. FC Union Berlin,6,Bayer 04 Leverkusen,1,0,1,0,Home Win,1
+77463,2026-02-21T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,23,23. Spieltag,65,1. FC Köln,175,TSG Hoffenheim,2,2,1,1,Draw,4
+77458,2026-02-21T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,23,23. Spieltag,1635,RB Leipzig,7,Borussia Dortmund,2,2,2,0,Draw,4
+77456,2026-02-22T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,23,23. Spieltag,112,SC Freiburg,87,Borussia Mönchengladbach,2,1,1,0,Home Win,3
+77461,2026-02-22T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,23,23. Spieltag,98,FC St. Pauli,134,SV Werder Bremen,2,1,0,0,Home Win,3
+77462,2026-02-22T19:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,23,23. Spieltag,199,1. FC Heidenheim 1846,16,VfB Stuttgart,3,3,2,2,Draw,6
+77470,2026-02-27T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,24,24. Spieltag,95,FC Augsburg,65,1. FC Köln,2,0,0,0,Home Win,2
+77464,2026-02-28T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,24,24. Spieltag,6,Bayer 04 Leverkusen,81,1. FSV Mainz 05,1,1,0,0,Draw,2
+77467,2026-02-28T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,24,24. Spieltag,134,SV Werder Bremen,199,1. FC Heidenheim 1846,2,0,0,0,Home Win,2
+77469,2026-02-28T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,24,24. Spieltag,87,Borussia Mönchengladbach,80,1. FC Union Berlin,1,0,0,0,Home Win,1
+77471,2026-02-28T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,24,24. Spieltag,175,TSG Hoffenheim,98,FC St. Pauli,0,1,0,1,Away Win,1
+77466,2026-02-28T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,24,24. Spieltag,7,Borussia Dortmund,40,FC Bayern München,2,3,1,0,Away Win,5
+77468,2026-03-01T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,24,24. Spieltag,16,VfB Stuttgart,131,VfL Wolfsburg,4,0,3,0,Home Win,4
+77465,2026-03-01T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,24,24. Spieltag,91,Eintracht Frankfurt,112,SC Freiburg,2,0,0,0,Home Win,2
+77472,2026-03-01T19:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,24,24. Spieltag,100,Hamburger SV,1635,RB Leipzig,1,2,1,1,Away Win,3
+77409,2026-03-04T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,17,17. Spieltag,100,Hamburger SV,6,Bayer 04 Leverkusen,0,1,0,0,Away Win,1
+77473,2026-03-06T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,25,25. Spieltag,40,FC Bayern München,87,Borussia Mönchengladbach,4,1,2,0,Home Win,5
+77474,2026-03-07T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,25,25. Spieltag,112,SC Freiburg,6,Bayer 04 Leverkusen,3,3,2,2,Draw,6
+77475,2026-03-07T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,25,25. Spieltag,81,1. FSV Mainz 05,16,VfB Stuttgart,2,2,1,0,Draw,4
+77476,2026-03-07T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,25,25. Spieltag,1635,RB Leipzig,95,FC Augsburg,2,1,0,1,Home Win,3
+77477,2026-03-07T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,25,25. Spieltag,131,VfL Wolfsburg,100,Hamburger SV,1,2,1,1,Away Win,3
+77480,2026-03-07T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,25,25. Spieltag,199,1. FC Heidenheim 1846,175,TSG Hoffenheim,2,4,0,2,Away Win,6
+77481,2026-03-07T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,25,25. Spieltag,65,1. FC Köln,7,Borussia Dortmund,1,2,0,1,Away Win,3
+77479,2026-03-08T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,25,25. Spieltag,98,FC St. Pauli,91,Eintracht Frankfurt,0,0,0,0,Draw,0
+77478,2026-03-08T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,25,25. Spieltag,80,1. FC Union Berlin,134,SV Werder Bremen,1,4,1,2,Away Win,5
+77488,2026-03-13T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,26,26. Spieltag,87,Borussia Mönchengladbach,98,FC St. Pauli,2,0,1,0,Home Win,2
+77482,2026-03-14T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,26,26. Spieltag,6,Bayer 04 Leverkusen,40,FC Bayern München,1,1,1,0,Draw,2
+77483,2026-03-14T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,26,26. Spieltag,91,Eintracht Frankfurt,199,1. FC Heidenheim 1846,1,0,0,0,Home Win,1
+77484,2026-03-14T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,26,26. Spieltag,7,Borussia Dortmund,95,FC Augsburg,2,0,0,0,Home Win,2
+77489,2026-03-14T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,26,26. Spieltag,175,TSG Hoffenheim,131,VfL Wolfsburg,1,1,0,0,Draw,2
+77490,2026-03-14T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,26,26. Spieltag,100,Hamburger SV,65,1. FC Köln,1,1,1,1,Draw,2
+77486,2026-03-15T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,26,26. Spieltag,134,SV Werder Bremen,81,1. FSV Mainz 05,0,2,0,1,Away Win,2
+77485,2026-03-15T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,26,26. Spieltag,112,SC Freiburg,80,1. FC Union Berlin,0,1,0,0,Away Win,1
+77487,2026-03-15T19:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,26,26. Spieltag,16,VfB Stuttgart,1635,RB Leipzig,1,0,0,0,Home Win,1
+77494,2026-03-20T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,27,27. Spieltag,1635,RB Leipzig,175,TSG Hoffenheim,5,0,4,0,Home Win,5
+77491,2026-03-21T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,27,27. Spieltag,40,FC Bayern München,80,1. FC Union Berlin,4,0,2,0,Home Win,4
+77495,2026-03-21T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,27,27. Spieltag,131,VfL Wolfsburg,134,SV Werder Bremen,0,1,0,0,Away Win,1
+77498,2026-03-21T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,27,27. Spieltag,199,1. FC Heidenheim 1846,6,Bayer 04 Leverkusen,3,3,0,2,Draw,6
+77499,2026-03-21T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,27,27. Spieltag,65,1. FC Köln,87,Borussia Mönchengladbach,3,3,2,2,Draw,6
+77492,2026-03-21T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,27,27. Spieltag,7,Borussia Dortmund,100,Hamburger SV,3,2,0,2,Home Win,5
+77493,2026-03-22T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,27,27. Spieltag,81,1. FSV Mainz 05,91,Eintracht Frankfurt,2,1,1,1,Home Win,3
+77497,2026-03-22T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,27,27. Spieltag,98,FC St. Pauli,112,SC Freiburg,1,2,1,0,Away Win,3
+77496,2026-03-22T19:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,27,27. Spieltag,95,FC Augsburg,16,VfB Stuttgart,2,5,0,3,Away Win,7
+77500,2026-04-04T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,28,28. Spieltag,6,Bayer 04 Leverkusen,131,VfL Wolfsburg,6,3,2,3,Home Win,9
+77502,2026-04-04T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,28,28. Spieltag,112,SC Freiburg,40,FC Bayern München,2,3,0,0,Away Win,5
+77503,2026-04-04T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,28,28. Spieltag,134,SV Werder Bremen,1635,RB Leipzig,1,2,0,1,Away Win,3
+77505,2026-04-04T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,28,28. Spieltag,87,Borussia Mönchengladbach,199,1. FC Heidenheim 1846,2,2,1,1,Draw,4
+77507,2026-04-04T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,28,28. Spieltag,175,TSG Hoffenheim,81,1. FSV Mainz 05,1,2,1,1,Away Win,3
+77508,2026-04-04T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,28,28. Spieltag,100,Hamburger SV,95,FC Augsburg,1,1,0,1,Draw,2
+77504,2026-04-04T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,28,28. Spieltag,16,VfB Stuttgart,7,Borussia Dortmund,0,2,0,0,Away Win,2
+77506,2026-04-05T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,28,28. Spieltag,80,1. FC Union Berlin,98,FC St. Pauli,1,1,0,1,Draw,2
+77501,2026-04-05T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,28,28. Spieltag,91,Eintracht Frankfurt,65,1. FC Köln,2,2,0,0,Draw,4
+77514,2026-04-10T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,29,29. Spieltag,95,FC Augsburg,175,TSG Hoffenheim,2,2,2,2,Draw,4
+77509,2026-04-11T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,29,29. Spieltag,7,Borussia Dortmund,6,Bayer 04 Leverkusen,0,1,0,1,Away Win,1
+77511,2026-04-11T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,29,29. Spieltag,1635,RB Leipzig,87,Borussia Mönchengladbach,1,0,0,0,Home Win,1
+77513,2026-04-11T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,29,29. Spieltag,131,VfL Wolfsburg,91,Eintracht Frankfurt,1,2,0,2,Away Win,3
+77516,2026-04-11T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,29,29. Spieltag,199,1. FC Heidenheim 1846,80,1. FC Union Berlin,3,1,2,0,Home Win,4
+77515,2026-04-11T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,29,29. Spieltag,98,FC St. Pauli,40,FC Bayern München,0,5,0,1,Away Win,5
+77517,2026-04-12T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,29,29. Spieltag,65,1. FC Köln,134,SV Werder Bremen,3,1,1,0,Home Win,4
+77512,2026-04-12T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,29,29. Spieltag,16,VfB Stuttgart,100,Hamburger SV,4,0,2,0,Home Win,4
+77510,2026-04-12T19:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,29,29. Spieltag,81,1. FSV Mainz 05,112,SC Freiburg,0,1,0,0,Away Win,1
+77525,2026-04-17T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,30,30. Spieltag,98,FC St. Pauli,65,1. FC Köln,1,1,0,0,Draw,2
+77519,2026-04-18T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,30,30. Spieltag,6,Bayer 04 Leverkusen,95,FC Augsburg,1,2,1,1,Away Win,3
+77522,2026-04-18T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,30,30. Spieltag,134,SV Werder Bremen,100,Hamburger SV,3,1,1,1,Home Win,4
+77524,2026-04-18T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,30,30. Spieltag,80,1. FC Union Berlin,131,VfL Wolfsburg,1,2,0,1,Away Win,3
+77526,2026-04-18T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,30,30. Spieltag,175,TSG Hoffenheim,7,Borussia Dortmund,2,1,0,0,Home Win,3
+77520,2026-04-18T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,30,30. Spieltag,91,Eintracht Frankfurt,1635,RB Leipzig,1,3,1,1,Away Win,4
+77521,2026-04-19T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,30,30. Spieltag,112,SC Freiburg,199,1. FC Heidenheim 1846,2,1,1,0,Home Win,3
+77518,2026-04-19T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,30,30. Spieltag,40,FC Bayern München,16,VfB Stuttgart,4,2,3,1,Home Win,6
+77523,2026-04-19T19:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,30,30. Spieltag,87,Borussia Mönchengladbach,81,1. FSV Mainz 05,1,1,1,0,Draw,2
+77529,2026-04-24T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,31,31. Spieltag,1635,RB Leipzig,80,1. FC Union Berlin,3,1,2,0,Home Win,4
+77528,2026-04-25T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,31,31. Spieltag,81,1. FSV Mainz 05,40,FC Bayern München,3,4,3,0,Away Win,7
+77531,2026-04-25T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,31,31. Spieltag,131,VfL Wolfsburg,87,Borussia Mönchengladbach,0,0,0,0,Draw,0
+77532,2026-04-25T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,31,31. Spieltag,95,FC Augsburg,91,Eintracht Frankfurt,1,1,1,0,Draw,2
+77533,2026-04-25T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,31,31. Spieltag,199,1. FC Heidenheim 1846,98,FC St. Pauli,2,0,1,0,Home Win,2
+77534,2026-04-25T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,31,31. Spieltag,65,1. FC Köln,6,Bayer 04 Leverkusen,1,2,0,1,Away Win,3
+77535,2026-04-25T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,31,31. Spieltag,100,Hamburger SV,175,TSG Hoffenheim,1,2,1,2,Away Win,3
+77530,2026-04-26T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,31,31. Spieltag,16,VfB Stuttgart,134,SV Werder Bremen,1,1,0,0,Draw,2
+77527,2026-04-26T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,31,31. Spieltag,7,Borussia Dortmund,112,SC Freiburg,4,0,3,0,Home Win,4
+77536,2026-05-02T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,32,32. Spieltag,40,FC Bayern München,199,1. FC Heidenheim 1846,3,3,1,2,Draw,6
+77538,2026-05-02T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,32,32. Spieltag,91,Eintracht Frankfurt,100,Hamburger SV,1,2,0,0,Away Win,3
+77540,2026-05-02T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,32,32. Spieltag,134,SV Werder Bremen,95,FC Augsburg,1,3,0,2,Away Win,4
+77542,2026-05-02T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,32,32. Spieltag,80,1. FC Union Berlin,65,1. FC Köln,2,2,0,1,Draw,4
+77544,2026-05-02T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,32,32. Spieltag,175,TSG Hoffenheim,16,VfB Stuttgart,3,3,2,1,Draw,6
+77537,2026-05-02T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,32,32. Spieltag,6,Bayer 04 Leverkusen,1635,RB Leipzig,4,1,2,0,Home Win,5
+77543,2026-05-03T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,32,32. Spieltag,98,FC St. Pauli,81,1. FSV Mainz 05,1,2,0,2,Away Win,3
+77541,2026-05-03T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,32,32. Spieltag,87,Borussia Mönchengladbach,7,Borussia Dortmund,1,0,0,0,Home Win,1
+77539,2026-05-03T19:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,32,32. Spieltag,112,SC Freiburg,131,VfL Wolfsburg,1,1,0,0,Draw,2
+77545,2026-05-08T20:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,33,33. Spieltag,7,Borussia Dortmund,91,Eintracht Frankfurt,3,2,2,1,Home Win,5
+77547,2026-05-09T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,33,33. Spieltag,1635,RB Leipzig,98,FC St. Pauli,2,1,1,0,Home Win,3
+77548,2026-05-09T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,33,33. Spieltag,16,VfB Stuttgart,6,Bayer 04 Leverkusen,3,1,2,1,Home Win,4
+77550,2026-05-09T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,33,33. Spieltag,95,FC Augsburg,87,Borussia Mönchengladbach,3,1,2,0,Home Win,4
+77551,2026-05-09T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,33,33. Spieltag,175,TSG Hoffenheim,134,SV Werder Bremen,1,0,1,0,Home Win,1
+77549,2026-05-09T18:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,33,33. Spieltag,131,VfL Wolfsburg,40,FC Bayern München,0,1,0,0,Away Win,1
+77553,2026-05-10T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,33,33. Spieltag,100,Hamburger SV,112,SC Freiburg,3,2,1,1,Home Win,5
+77552,2026-05-10T17:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,33,33. Spieltag,65,1. FC Köln,199,1. FC Heidenheim 1846,1,3,1,2,Away Win,4
+77546,2026-05-10T19:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,33,33. Spieltag,81,1. FSV Mainz 05,80,1. FC Union Berlin,1,3,0,1,Away Win,4
+77554,2026-05-16T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,34,34. Spieltag,40,FC Bayern München,65,1. FC Köln,5,1,3,1,Home Win,6
+77555,2026-05-16T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,34,34. Spieltag,6,Bayer 04 Leverkusen,100,Hamburger SV,1,1,0,0,Draw,2
+77556,2026-05-16T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,34,34. Spieltag,91,Eintracht Frankfurt,16,VfB Stuttgart,2,2,0,2,Draw,4
+77557,2026-05-16T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,34,34. Spieltag,112,SC Freiburg,1635,RB Leipzig,4,1,2,1,Home Win,5
+77558,2026-05-16T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,34,34. Spieltag,134,SV Werder Bremen,7,Borussia Dortmund,0,2,0,0,Away Win,2
+77559,2026-05-16T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,34,34. Spieltag,87,Borussia Mönchengladbach,175,TSG Hoffenheim,4,0,2,0,Home Win,4
+77560,2026-05-16T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,34,34. Spieltag,80,1. FC Union Berlin,95,FC Augsburg,4,0,2,0,Home Win,4
+77561,2026-05-16T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,34,34. Spieltag,98,FC St. Pauli,131,VfL Wolfsburg,1,3,0,1,Away Win,4
+77562,2026-05-16T15:30:00,4821,1. Fußball-Bundesliga 2025/2026,2025,bl1,True,34,34. Spieltag,199,1. FC Heidenheim 1846,81,1. FSV Mainz 05,0,2,0,2,Away Win,2
